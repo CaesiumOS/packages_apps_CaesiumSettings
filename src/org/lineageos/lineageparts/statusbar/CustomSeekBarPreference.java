@@ -33,7 +33,7 @@ import androidx.core.view.ViewCompat;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceViewHolder;
 
-import com.android.settings.R;
+import com.lineageos.lineageparts.R;
 import com.android.settingslib.widget.SliderPreference;
 
 import com.google.android.material.slider.LabelFormatter;

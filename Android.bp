@@ -33,6 +33,7 @@ android_app {
         "jsr305",
         "org.lineageos.platform.internal",
         "SettingsLibPreference",
+        "SettingsLibSliderPreference",
         "SystemUISharedLib",
         "LineagePreferenceLib",
     ],
