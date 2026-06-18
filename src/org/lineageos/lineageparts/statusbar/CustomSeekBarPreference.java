@@ -41,7 +41,7 @@ import com.google.android.material.slider.Slider;
 
 public class CustomSeekBarPreference extends SliderPreference {
 
-    private static final String SETTINGS_NS = "http://schemas.android.com/apk/res/com.android.settings";
+    private static final String SETTINGS_NS = "http://schemas.android.com/apk/res/org.lineageos.lineageparts";
     private static final String ANDROIDNS = "http://schemas.android.com/apk/res/android";
 
     private boolean mShowSign;
