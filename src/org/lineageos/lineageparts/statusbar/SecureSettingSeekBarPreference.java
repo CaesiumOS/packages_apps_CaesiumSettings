@@ -19,6 +19,8 @@ package org.lineageos.lineageparts.statusbar;
 import android.content.Context;
 import android.util.AttributeSet;
 
+import org.lineageos.lineageparts.utils.SecureSettingsStore;
+
 public class SecureSettingSeekBarPreference extends CustomSeekBarPreference {
 
     public SecureSettingSeekBarPreference(Context context, AttributeSet attrs) {
