@@ -12,6 +12,13 @@
     android:key="button_settings"
     android:title="@string/button_pref_title">
 
+    <org.lineageos.lineageparts.statusbar.SecureSettingPrimarySwitchPreference
+        android:key="smart_pixel_filter_enabled"
+        android:title="@string/smart_pixels_title"
+        android:summary="@string/smart_pixels_summary"
+        android:fragment="org.lineageos.lineageparts.statusbar.SmartPixels"
+        android:defaultValue="false" />
+
     <SwitchPreferenceCompat
         android:key="disable_nav_keys"
         android:title="@string/disable_navkeys_title"
