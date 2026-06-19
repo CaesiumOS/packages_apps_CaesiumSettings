@@ -23,7 +23,7 @@
         android:key="smart_pixel_filter_enabled"
         android:title="@string/enable" />
 
-    <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+    <org.lineageos.lineageparts.statusbar.SecureSettingSeekBarPreference
         android:key="smart_pixel_filter_percent"
         android:title="@string/smart_pixels_percent"
         android:defaultValue="25"
